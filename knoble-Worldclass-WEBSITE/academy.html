@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      Join the Knoble Academy | Software Development and AI Training
+    </title>
+    <meta
+      name="description"
+      content="Apply to the Knoble Academy and train as a software engineer who builds with AI. Choose online or physical classes."
+    />
+    <link
+      rel="canonical"
+      href="https://knoblecommunications.com/academy.html"
+    />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#f8fbf9" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Join the Knoble Academy" />
+    <meta
+      property="og:description"
+      content="Train as a software engineer who builds with AI."
+    />
+    <meta
+      property="og:image"
+      content="https://knoblecommunications.com/og-image.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      property="og:url"
+      content="https://knoblecommunications.com/academy.html"
+    />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "Knoble Academy",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Knoble AI Solutions"
+        },
+        "url": "https://knoblecommunications.com/academy.html",
+        "description": "Training for aspiring software engineers who build with AI."
+      }
+    </script>
+    <style>
+      :root {
+        --bg: #f8fbf9;
+        --ink: #0e1a13;
+        --mut: #5d6b63;
+        --ln: rgba(14, 26, 19, 0.12);
+        --g: #008f3d;
+        --mist: #e8f5ee;
+        --e: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font: 300 17px/1.65 "Hanken Grotesk", system-ui, sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+        min-height: 100svh;
+        position: relative;
+      }
+      body::before,
+      body::after {
+        content: "";
+        position: fixed;
+        border-radius: 50%;
+        filter: blur(90px);
+        z-index: -1;
+        pointer-events: none;
+      }
+      body::before {
+        width: 560px;
+        height: 560px;
+        right: -160px;
+        top: -80px;
+        background: radial-gradient(#b8ecd0, transparent 70%);
+      }
+      body::after {
+        width: 480px;
+        height: 480px;
+        left: -180px;
+        bottom: -120px;
+        background: radial-gradient(#c6eef5, transparent 70%);
+      }
+      a {
+        color: inherit;
+      }
+      h1,
+      h2 {
+        font-family: "Instrument Serif", Georgia, serif;
+        font-weight: 400;
+        letter-spacing: -0.025em;
+        line-height: 1.05;
+      }
+      h1 {
+        font-size: clamp(44px, 5.6vw, 80px);
+      }
+      h2 {
+        font-size: clamp(34px, 4vw, 54px);
+      }
+      .soft {
+        color: var(--mut);
+      }
+      .wrap {
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 0 clamp(20px, 4vw, 48px);
+      }
+      :focus-visible {
+        outline: 2px solid var(--g);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+      header {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 10;
+        background: rgba(248, 251, 249, 0.82);
+        -webkit-backdrop-filter: blur(16px);
+        backdrop-filter: blur(16px);
+        box-shadow: 0 1px 0 var(--ln);
+      }
+      header .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 74px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-weight: 500;
+        text-decoration: none;
+      }
+      .brand img {
+        height: 40px;
+        width: auto;
+      }
+      .back {
+        font-size: 15px;
+        color: var(--mut);
+        text-decoration: none;
+        transition: color 0.6s;
+      }
+      .back:hover {
+        color: var(--ink);
+      }
+      .shell {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: clamp(30px, 6vw, 90px);
+        align-items: start;
+        padding-top: 128px;
+        padding-bottom: 90px;
+      }
+      .intro {
+        position: sticky;
+        top: 112px;
+      }
+      .tag {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--g);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+      .tag::before {
+        content: "";
+        width: 26px;
+        height: 1px;
+        background: var(--g);
+      }
+      .intro p {
+        margin: 24px 0 36px;
+        max-width: 440px;
+      }
+      .path {
+        list-style: none;
+        display: grid;
+        gap: 0;
+        margin-bottom: 34px;
+      }
+      .path li {
+        display: grid;
+        grid-template-columns: 28px 1fr;
+        gap: 6px 16px;
+        padding-bottom: 22px;
+        position: relative;
+      }
+      .path li::before {
+        content: "";
+        width: 13px;
+        height: 13px;
+        border-radius: 50%;
+        box-shadow: 0 0 0 1.5px var(--g);
+        background: var(--bg);
+        margin: 6px 0 0 4px;
+      }
+      .path li:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        left: 10px;
+        top: 24px;
+        bottom: -2px;
+        width: 1px;
+        background: var(--ln);
+      }
+      .path li:first-child::before {
+        background: var(--g);
+      }
+      .path b {
+        font-weight: 500;
+      }
+      .path small {
+        grid-column: 2;
+        color: var(--mut);
+        font-size: 15px;
+        margin-top: -8px;
+      }
+      .pts {
+        list-style: none;
+        display: grid;
+        gap: 10px;
+        font-size: 15.5px;
+      }
+      .pts li {
+        padding-left: 24px;
+        position: relative;
+      }
+      .pts li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 11px;
+        width: 12px;
+        height: 1px;
+        background: var(--g);
+      }
+      .card {
+        background: #fff;
+        border-radius: 32px;
+        padding: clamp(24px, 4vw, 52px);
+        box-shadow: inset 0 0 0 1px var(--ln),
+          0 50px 90px -60px rgba(14, 26, 19, 0.35);
+      }
+      .pg {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+      .pg i {
+        flex: 1;
+        height: 4px;
+        border-radius: 4px;
+        background: var(--ln);
+        transition: background 0.9s var(--e);
+      }
+      .pg i.on {
+        background: var(--g);
+      }
+      #lab {
+        font-size: 14px;
+        color: var(--mut);
+        margin-bottom: 30px;
+        min-height: 22px;
+      }
+      .step {
+        display: none;
+      }
+      .step.on {
+        display: block;
+        animation: in 0.9s var(--e);
+      }
+      @keyframes in {
+        from {
+          opacity: 0;
+          transform: translateY(18px);
+        }
+      }
+      .step > h2 {
+        margin-bottom: 8px;
+      }
+      .step > .soft {
+        margin-bottom: 28px;
+      }
+      .f {
+        margin-bottom: 20px;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+      }
+      label {
+        display: block;
+        font-size: 14px;
+        font-weight: 500;
+        margin-bottom: 8px;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="tel"],
+      input[type="url"],
+      select,
+      textarea {
+        width: 100%;
+        font: 300 16px/1.4 inherit;
+        font-family: inherit;
+        color: var(--ink);
+        padding: 14px 16px;
+        border: 0;
+        border-radius: 14px;
+        background: #fff;
+        box-shadow: inset 0 0 0 1px var(--ln);
+        transition: box-shadow 0.5s var(--e);
+        appearance: none;
+      }
+      select {
+        background: #fff
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 8l5 5 5-5' fill='none' stroke='%235d6b63' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E")
+          no-repeat right 14px center/18px;
+        padding-right: 42px;
+      }
+      textarea {
+        resize: vertical;
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: 0;
+        box-shadow: inset 0 0 0 1.5px var(--g), 0 0 0 5px rgba(0, 143, 61, 0.12);
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .chips label {
+        position: relative;
+        margin: 0;
+        font-weight: 300;
+      }
+      .chips input {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+        margin: 0;
+      }
+      .chips span {
+        display: block;
+        padding: 11px 18px;
+        border-radius: 99px;
+        box-shadow: inset 0 0 0 1px var(--ln);
+        font-size: 15px;
+        transition: all 0.6s var(--e);
+      }
+      .chips input:hover + span {
+        box-shadow: inset 0 0 0 1px var(--g);
+      }
+      .chips input:checked + span {
+        background: var(--ink);
+        color: #fff;
+        box-shadow: none;
+      }
+      .chips input:focus-visible + span {
+        outline: 2px solid var(--g);
+        outline-offset: 3px;
+      }
+      .chips.cds {
+        display: grid;
+      }
+      .chips.cds span {
+        border-radius: 16px;
+        padding: 14px 18px;
+      }
+      .chips.cds small {
+        display: block;
+        color: var(--mut);
+        font-size: 14px;
+      }
+      .chips.cds input:checked + span small {
+        color: #b9ccc0;
+      }
+      .ck {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        font-weight: 300;
+        font-size: 15px;
+        margin: 26px 0 6px;
+        cursor: pointer;
+      }
+      .ck input {
+        width: 20px;
+        height: 20px;
+        margin-top: 3px;
+        accent-color: var(--g);
+        flex: none;
+      }
+      .note {
+        font-size: 14.5px;
+        color: var(--g);
+        background: var(--mist);
+        padding: 12px 16px;
+        border-radius: 12px;
+        margin: -6px 0 18px;
+      }
+      .err {
+        color: #b3261e;
+        font-size: 15px;
+        margin-top: 16px;
+      }
+      .err a {
+        text-decoration: underline;
+      }
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        margin-top: 32px;
+      }
+      .nav .nx,
+      .nav > button:only-child {
+        margin-left: auto;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 15px 28px;
+        border-radius: 99px;
+        border: 0;
+        background: var(--ink);
+        color: #fff;
+        font: 500 16px inherit;
+        font-family: inherit;
+        cursor: pointer;
+        text-decoration: none;
+        transition: background 0.8s var(--e), transform 0.8s var(--e),
+          box-shadow 0.8s var(--e);
+      }
+      .btn:hover {
+        background: var(--g);
+        transform: translateY(-2px);
+        box-shadow: 0 18px 40px -16px rgba(0, 143, 61, 0.55);
+      }
+      .btn i {
+        font-style: normal;
+      }
+      .btn:disabled {
+        opacity: 0.6;
+        pointer-events: none;
+      }
+      .btn.ghost {
+        background: transparent;
+        color: var(--ink);
+        box-shadow: inset 0 0 0 1px var(--ln);
+      }
+      .btn.ghost:hover {
+        background: var(--mist);
+        box-shadow: inset 0 0 0 1px var(--g);
+      }
+      .modes {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin-top: 8px;
+      }
+      .mode {
+        all: unset;
+        box-sizing: border-box;
+        cursor: pointer;
+        padding: 28px;
+        border-radius: 22px;
+        background: #fff;
+        box-shadow: inset 0 0 0 1px var(--ln);
+        transition: transform 1s var(--e), box-shadow 1s var(--e);
+      }
+      .mode:hover,
+      .mode:focus-visible {
+        transform: translateY(-4px);
+        box-shadow: inset 0 0 0 1.5px var(--g),
+          0 30px 50px -30px rgba(0, 143, 61, 0.5);
+      }
+      .mode[disabled] {
+        opacity: 0.5;
+        pointer-events: none;
+      }
+      .mode svg {
+        width: 34px;
+        height: 34px;
+        color: var(--g);
+        margin-bottom: 18px;
+      }
+      .mode b {
+        display: block;
+        font: 400 28px/1.1 "Instrument Serif", serif;
+        margin-bottom: 6px;
+      }
+      .mode small {
+        color: var(--mut);
+        font-size: 15px;
+        display: block;
+      }
+      .done {
+        text-align: center;
+        padding: 10px 0;
+      }
+      .ok {
+        width: 88px;
+        height: 88px;
+        margin: 0 auto 24px;
+      }
+      .ok circle,
+      .ok path {
+        fill: none;
+        stroke: var(--g);
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-dasharray: 260;
+        stroke-dashoffset: 260;
+        animation: dw 1.8s var(--e) forwards;
+      }
+      .ok path {
+        animation-delay: 0.5s;
+        stroke-width: 3;
+      }
+      @keyframes dw {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      .done p {
+        max-width: 460px;
+        margin: 16px auto 28px;
+      }
+      .next {
+        text-align: left;
+        list-style: none;
+        max-width: 420px;
+        margin: 0 auto 34px;
+        display: grid;
+        gap: 12px;
+        font-size: 15.5px;
+        counter-reset: n;
+      }
+      .next li {
+        padding-left: 36px;
+        position: relative;
+        counter-increment: n;
+      }
+      .next li::before {
+        content: counter(n);
+        position: absolute;
+        left: 0;
+        top: 2px;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: var(--mist);
+        color: var(--g);
+        font-size: 13px;
+        font-weight: 500;
+        display: grid;
+        place-items: center;
+      }
+      @media (max-width: 900px) {
+        .shell {
+          grid-template-columns: 1fr;
+          padding-top: 104px;
+        }
+        .intro {
+          position: static;
+        }
+        .path {
+          display: none;
+        }
+        .intro p {
+          margin: 18px 0 22px;
+        }
+      }
+      @media (max-width: 560px) {
+        .row,
+        .modes {
+          grid-template-columns: 1fr;
+        }
+        .card {
+          border-radius: 24px;
+        }
+        .nav .btn {
+          flex: 1;
+        }
+        .back {
+          font-size: 14px;
+        }
+        .brand span {
+          display: none;
+        }
+      }
+      @media (min-width: 1600px) {
+        body {
+          font-size: 19px;
+        }
+        .wrap {
+          max-width: 1480px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .step.on {
+          animation: none;
+        }
+        html {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            src="data:image/webp;base64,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"
+            alt="Knoble AI Solutions logo"
+          /><span>Knoble AI Solutions</span></a
+        ><a class="back" href="index.html">← Back to home</a>
+      </div>
+    </header>
+    <main class="wrap shell">
+      <aside class="intro">
+        <div class="tag">Knoble Academy</div>
+        <h1>Learn to build <span class="soft">with AI.</span></h1>
+        <p class="soft">
+          Train to become the software engineer organizations want to hire.
+          Applying only takes a few minutes.
+        </p>
+        <ol class="path">
+          <li><b>Apply</b><small>Tell us about you</small></li>
+          <li>
+            <b>Choose</b
+            ><small
+              >Online or physical classes  <br/>
+              (4 slots only for the physical classes)</small
+            >
+          </li>
+          <li><b>Start</b><small>We contact you with next steps</small></li>
+        </ol>
+        <ul class="pts">
+          <li>Build real projects, not just tutorials</li>
+          <li>Learn online or in person</li>
+          <li>Mentorship from the Knoble team</li>
+        </ul>
+      </aside>
+      <section class="card" id="apply" aria-live="polite">
+        <div class="pg"><i class="on"></i><i></i><i></i><i></i></div>
+        <p id="lab"></p>
+        <form id="f" novalidate>
+          <input
+            type="text"
+            name="_honey"
+            style="display: none"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+          />
+          <div class="step on">
+            <h2>Tell us about you</h2>
+            <p class="soft">We will use these details to contact you.</p>
+            <div class="f">
+              <label for="name">Full name</label
+              ><input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Your full name"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="f">
+              <label for="email">Email address</label
+              ><input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <div class="f">
+              <label for="whatsapp">WhatsApp or phone number</label
+              ><input
+                id="whatsapp"
+                name="whatsapp"
+                type="tel"
+                placeholder="+234 000 000 0000"
+                required
+                autocomplete="tel"
+              />
+            </div>
+            <div class="row">
+              <div class="f">
+                <label for="age">Age range</label
+                ><select id="age" name="age" required>
+                  <option value="" disabled selected>Select</option>
+                  <option value="Under 18">Under 18</option>
+                  <option value="18 to 24">18 to 24</option>
+                  <option value="25 to 34">25 to 34</option>
+                  <option value="35 to 44">35 to 44</option>
+                  <option value="45 and above">45 and above</option>
+                </select>
+              </div>
+              <div class="f">
+                <label for="gender">Gender</label
+                ><select id="gender" name="gender">
+                  <option value="" disabled selected>Select</option>
+                  <option value="Female">Female</option>
+                  <option value="Male">Male</option>
+                  <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+              </div>
+            </div>
+            <p class="note" id="minor" hidden>
+              Welcome! If you are under 18, a parent or guardian will need to
+              approve your place, and we will reach out to them.
+            </p>
+            <div class="row">
+              <div class="f">
+                <label for="country">Country</label
+                ><input
+                  id="country"
+                  name="country"
+                  type="text"
+                  placeholder="Nigeria"
+                  required
+                  autocomplete="country-name"
+                />
+              </div>
+              <div class="f">
+                <label for="city">City or state</label
+                ><input
+                  id="city"
+                  name="city"
+                  type="text"
+                  placeholder="e.g. Port Harcourt"
+                  required
+                />
+              </div>
+            </div>
+            <div class="nav">
+              <button class="btn nx" type="submit">Continue <i>→</i></button>
+            </div>
+          </div>
+          <div class="step">
+            <h2>Your background</h2>
+            <p class="soft">This helps us place you in the right class.</p>
+            <div class="f">
+              <label for="education">Highest level of education</label
+              ><select id="education" name="education" required>
+                <option value="" disabled selected>Select</option>
+                <option value="Secondary school">Secondary school</option>
+                <option value="OND or diploma">OND or diploma</option>
+                <option value="Bachelor&#x27;s degree">
+                  Bachelor&#x27;s degree
+                </option>
+                <option value="Master&#x27;s degree or higher">
+                  Master&#x27;s degree or higher
+                </option>
+                <option value="Self-taught or other">
+                  Self-taught or other
+                </option>
+              </select>
+            </div>
+            <div class="f">
+              <label for="status">What best describes you right now?</label
+              ><select id="status" name="status" required>
+                <option value="" disabled selected>Select</option>
+                <option value="Student">Student</option>
+                <option value="Employed">Employed</option>
+                <option value="Self-employed">Self-employed</option>
+                <option value="Job-seeking">Job-seeking</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="f">
+              <label for="field">Field of study or profession (optional)</label
+              ><input
+                id="field"
+                name="field"
+                type="text"
+                placeholder="e.g. Accounting, Design, Teaching"
+              />
+            </div>
+            <div class="f">
+              <label>Your coding experience</label>
+              <div class="chips">
+                <label
+                  ><input
+                    type="radio"
+                    name="experience"
+                    value="Complete beginner"
+                    required
+                  /><span>Complete beginner</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="experience"
+                    value="I know the basics"
+                    required
+                  /><span>I know the basics</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="experience"
+                    value="I have built small projects"
+                    required
+                  /><span>I have built small projects</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="experience"
+                    value="I work as a developer"
+                    required
+                  /><span>I work as a developer</span></label
+                >
+              </div>
+            </div>
+            <div class="f">
+              <label>Comfort with written and spoken English</label>
+              <div class="chips">
+                <label
+                  ><input
+                    type="radio"
+                    name="english"
+                    value="Excellent"
+                    required
+                  /><span>Excellent</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="english"
+                    value="Good"
+                    required
+                  /><span>Good</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="english"
+                    value="Basic"
+                    required
+                  /><span>Basic</span></label
+                >
+              </div>
+            </div>
+            <div class="nav">
+              <button class="btn ghost bk" type="button">Back</button
+              ><button class="btn nx" type="submit">Continue <i>→</i></button>
+            </div>
+          </div>
+          <div class="step">
+            <h2>Your goals</h2>
+            <p class="soft">Where do you want this to take you?</p>
+            <div class="f">
+              <label>Which path interests you most?</label>
+              <div class="chips cds">
+                <label
+                  ><input
+                    type="radio"
+                    name="track"
+                    value="Software Development with AI"
+                    required
+                  /><span
+                    >Software Development with AI<small
+                      >Build real apps and use AI to build faster</small
+                    ></span
+                  ></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="track"
+                    value="AI and Automation"
+                    required
+                  /><span
+                    >AI and Automation<small
+                      >Create workflows that save time</small
+                    ></span
+                  ></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="track"
+                    value="Web Development"
+                    required
+                  /><span
+                    >Web Development<small>Websites and web apps</small></span
+                  ></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="track"
+                    value="Cybersecurity Basics"
+                    required
+                  />
+                  <!-- <span -->
+                    <!-- > -->
+                    <!-- Cybersecurity Basics<small -->
+                      <!-- >Protect systems and data</small -->
+                    <!-- ></span -->
+                  <!-- ></label -->
+                <!-- ><label -->
+                  <!-- ><input -->
+                    <!-- type="radio" -->
+                    <!-- name="track" -->
+                    <!-- value="Not sure yet" -->
+                    <!-- required -->
+                  <!-- /> -->
+                  <span
+                    >Not sure yet<small>Help me choose</small></span
+                  ></label
+                >
+              </div>
+            </div>
+            <div class="f">
+              <label for="goal">What do you want from the Academy?</label
+              ><select id="goal" name="goal" required>
+                <option value="" disabled selected>Select</option>
+                <option value="Start a career in tech">
+                  Start a career in tech
+                </option>
+                <option value="Switch careers">Switch careers</option>
+                <option value="Build my own product or startup">
+                  Build my own product or startup
+                </option>
+                <option value="Freelance and earn online">
+                  Freelance and earn online
+                </option>
+                <option value="Upgrade my current skills">
+                  Upgrade my current skills
+                </option>
+              </select>
+            </div>
+            <div class="f">
+              <label>Hours you can study each week</label>
+              <div class="chips">
+                <label
+                  ><input
+                    type="radio"
+                    name="hours"
+                    value="Under 5"
+                    required
+                  /><span>Under 5</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="hours"
+                    value="5 to 10"
+                    required
+                  /><span>5 to 10</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="hours"
+                    value="10 to 20"
+                    required
+                  /><span>10 to 20</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="hours"
+                    value="20 or more"
+                    required
+                  /><span>20 or more</span></label
+                >
+              </div>
+            </div>
+            <div class="f">
+              <label for="why"
+                >Why do you want to join the Knoble Academy?</label
+              ><textarea
+                id="why"
+                name="motivation"
+                rows="4"
+                minlength="20"
+                required
+                placeholder="Tell us a little about your goals"
+              ></textarea>
+            </div>
+            <div class="nav">
+              <button class="btn ghost bk" type="button">Back</button
+              ><button class="btn nx" type="submit">Continue <i>→</i></button>
+            </div>
+          </div>
+          <div class="step">
+            <h2>Almost done</h2>
+            <p class="soft">A few quick questions about how you will learn.</p>
+            <div class="f">
+              <label>Do you have a laptop or desktop computer?</label>
+              <div class="chips">
+                <label
+                  ><input
+                    type="radio"
+                    name="laptop"
+                    value="Yes"
+                    required
+                  /><span>Yes</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="laptop"
+                    value="Not yet, but I can get one"
+                    required
+                  /><span>Not yet, but I can get one</span></label
+                ><label
+                  ><input type="radio" name="laptop" value="No" required /><span
+                    >No</span
+                  ></label
+                >
+              </div>
+            </div>
+            <div class="f">
+              <label>How is your internet connection?</label>
+              <div class="chips">
+                <label
+                  ><input
+                    type="radio"
+                    name="internet"
+                    value="Reliable"
+                    required
+                  /><span>Reliable</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="internet"
+                    value="Sometimes unstable"
+                    required
+                  /><span>Sometimes unstable</span></label
+                ><label
+                  ><input
+                    type="radio"
+                    name="internet"
+                    value="Limited"
+                    required
+                  /><span>Limited</span></label
+                >
+              </div>
+            </div>
+            <div class="f">
+              <label for="source">How did you hear about Knoble?</label
+              ><select id="source" name="source" required>
+                <option value="" disabled selected>Select</option>
+                <option value="Instagram">Instagram</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="X (Twitter)">X (Twitter)</option>
+                <option value="Facebook">Facebook</option>
+                <option value="TikTok">TikTok</option>
+                <option value="YouTube">YouTube</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Friend or colleague">Friend or colleague</option>
+                <option value="Google search">Google search</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="f">
+              <label for="link">LinkedIn or portfolio link (optional)</label
+              ><input
+                id="link"
+                name="link"
+                type="text"
+                placeholder="https://"
+              />
+            </div>
+            <label class="ck"
+              ><input
+                type="checkbox"
+                name="consent"
+                value="Yes"
+                required
+              /><span
+                >I confirm my details are accurate and agree that Knoble may
+                contact me by email and WhatsApp about my application.</span
+              ></label
+            >
+            <p class="err" id="e1" hidden>
+              We could not send your application. Please check your connection
+              and try again, or
+              <a
+                href="https://wa.me/2349122009459?text=Hello%2C%20I%20tried%20to%20apply%20to%20the%20Knoble%20Academy"
+                target="_blank"
+                rel="noopener"
+                >message us on WhatsApp</a
+              >.
+            </p>
+            <div class="nav">
+              <button class="btn ghost bk" type="button">Back</button
+              ><button class="btn" type="submit">Submit application</button>
+            </div>
+          </div>
+        </form>
+        <div class="step" id="s4">
+          <h2>How would you like to learn?</h2>
+          <p class="soft">
+            Your application is in. One last choice, and you can always talk to
+            us about it later.
+          </p>
+          <div class="modes">
+            <button class="mode" type="button" data-m="Online classes">
+              <svg
+                viewBox="0 0 32 32"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="4" y="6" width="24" height="15" rx="2" />
+                <path d="M2 26h28M12 21v5M20 21v5" /></svg
+              ><b>Online classes</b
+              ><small>Learn from anywhere, on your own device.</small>
+            </button>
+            <button class="mode" type="button" data-m="Physical classes">
+              <svg
+                viewBox="0 0 32 32"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M5 28V10l11-6 11 6v18M5 28h22M12 28v-8h8v8M12 14h2M18 14h2"
+                /></svg
+              ><b>Physical classes</b
+              ><small>Learn in person with the team. <br> (4 slots only)</small>
+            </button>
+          </div>
+          <p class="err" id="e2" hidden>
+            We could not save your choice. Please try again, or
+            <a
+              href="https://wa.me/2349122009459?text=Hello%2C%20I%20applied%20to%20the%20Knoble%20Academy"
+              target="_blank"
+              rel="noopener"
+              >message us on WhatsApp</a
+            >.
+          </p>
+        </div>
+        <div class="step done" id="s5">
+          <svg class="ok" viewBox="0 0 88 88" aria-hidden="true">
+            <circle cx="44" cy="44" r="40" />
+            <path d="M27 45l12 12 23-26" />
+          </svg>
+          <h2 id="hi">You are on the list.</h2>
+          <p class="soft">
+            We have your application and your <span id="md">class</span> choice.
+            The Knoble team will contact you by email and WhatsApp.
+          </p>
+          <ol class="next">
+            <li>We review your application.</li>
+            <li>We reach out to confirm your class option and next steps.</li>
+            <li>You start your journey with the Academy.</li>
+          </ol>
+          <div
+            class="cta"
+            style="
+              display: flex;
+              gap: 12px;
+              justify-content: center;
+              flex-wrap: wrap;
+            "
+          >
+            <a class="btn" href="index.html">Back to home</a
+            ><a
+              class="btn ghost"
+              href="https://wa.me/2349122009459?text=Hello%2C%20I%20applied%20to%20the%20Knoble%20Academy"
+              target="_blank"
+              rel="noopener"
+              >Chat with us</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      (() => {
+        const $ = (s, r = document) => r.querySelector(s),
+          $$ = (s, r = document) => [...r.querySelectorAll(s)];
+        const EP = "https://formsubmit.co/ajax/knoblecommunications@gmail.com",
+          form = $("#f"),
+          steps = [...$$(".step", form), $("#s4"), $("#s5")],
+          bars = $$(".pg i"),
+          NAMES = ["About you", "Your background", "Your goals", "Readiness"];
+        let n = 0,
+          data = {};
+        function show(i, scroll = true) {
+          n = i;
+          steps.forEach((s, k) => s.classList.toggle("on", k === i));
+          bars.forEach((b, k) => b.classList.toggle("on", k <= i));
+          $(".pg").style.display = i < 4 ? "flex" : "none";
+          $("#lab").textContent =
+            i < 4 ? `Step ${i + 1} of 4: ${NAMES[i]}` : "";
+          if (scroll)
+            $("#apply").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        const valid = () =>
+          $$("input,select,textarea", steps[n]).every((f) =>
+            f.reportValidity()
+          );
+        async function send(p) {
+          const r = await fetch(EP, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json",
+            },
+            body: JSON.stringify({
+              _template: "table",
+              _captcha: "false",
+              _replyto: p.email,
+              ...p,
+            }),
+          });
+          const j = await r.json().catch(() => ({}));
+          if (!r.ok || j.success === "false" || j.success === false) throw 0;
+        }
+        $("#age").onchange = (e) =>
+          ($("#minor").hidden = e.target.value !== "Under 18");
+        $$(".bk").forEach((b) => (b.onclick = () => show(n - 1)));
+        form.onsubmit = async (e) => {
+          e.preventDefault();
+          if (!valid()) return;
+          if (n < 3) return show(n + 1);
+          const b = $("button[type=submit]", steps[3]);
+          b.disabled = true;
+          b.textContent = "Sending...";
+          $("#e1").hidden = true;
+          data = Object.fromEntries(new FormData(form));
+          delete data._honey;
+          try {
+            await send({
+              ...data,
+              _subject: `New Knoble Academy application: ${data.name}`,
+            });
+            show(4);
+          } catch (x) {
+            $("#e1").hidden = false;
+          }
+          b.disabled = false;
+          b.textContent = "Submit application";
+        };
+        $$(".mode").forEach(
+          (b) =>
+            (b.onclick = async () => {
+              const m = b.dataset.m;
+              $$(".mode").forEach((x) => (x.disabled = true));
+              $("#e2").hidden = true;
+              try {
+                await send({
+                  name: data.name,
+                  email: data.email,
+                  whatsapp: data.whatsapp,
+                  country: data.country,
+                  city: data.city,
+                  learning_mode: m,
+                  _subject: `Academy class choice: ${data.name} chose ${m}`,
+                });
+                $("#md").textContent = m.toLowerCase();
+                $("#hi").textContent = `Welcome, ${
+                  (data.name || "").split(" ")[0] || "friend"
+                }. You are on the list.`;
+                show(5);
+              } catch (x) {
+                $("#e2").hidden = false;
+                $$(".mode").forEach((y) => (y.disabled = false));
+              }
+            })
+        );
+        show(0, false);
+      })();
+    </script>
+  </body>
+</html>
